@@ -1,5 +1,7 @@
 # Teste A/B: frequentista, bayesiano, bandit — e o custo de espiar
 
+[![CI](https://github.com/Maujor71/experimento-teste-ab/actions/workflows/ci.yml/badge.svg)](https://github.com/Maujor71/experimento-teste-ab/actions/workflows/ci.yml)
+
 **Experimento simulado e rotulado como simulado**, com verdade conhecida: A converte 10%, B converte 11%. O mesmo experimento é lido de três formas, e o erro mais comum da prática — espiar o p-valor e parar cedo — é medido em simulação.
 
 ![Posteriores e bandit](reports/figura_resumo.png)
