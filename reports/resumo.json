@@ -1,0 +1,39 @@
+{
+  "simulado": true,
+  "verdade": {
+    "p_a": 0.1,
+    "p_b": 0.11
+  },
+  "n_por_grupo_planejado": 14751,
+  "conversoes": {
+    "a": 1487,
+    "b": 1555
+  },
+  "frequentista": {
+    "taxa_a": 0.1008067249677988,
+    "taxa_b": 0.10541658192664904,
+    "diferenca_pp": 0.46098569588502447,
+    "z": 1.3018475114845784,
+    "p_valor": 0.19296851845042196,
+    "ic95_diferenca_pp": [
+      -0.2330525505024451,
+      1.155023942272494
+    ]
+  },
+  "bayesiano": {
+    "prob_b_melhor": 0.90264,
+    "perda_esperada_escolher_b_pp": 0.016338995535612758,
+    "diferenca_media_pp": 0.4616451328772438
+  },
+  "peeking_sob_h0": {
+    "taxa_falso_positivo_espiando": 0.2355,
+    "olhadas": 20,
+    "n_experimentos": 2000
+  },
+  "bandit": {
+    "conversoes_bandit": 2234,
+    "conversoes_fixo_50_50": 2173,
+    "conversoes_esperadas_oraculo": 2200.0,
+    "parcela_trafego_b_bandit": 0.6743
+  }
+}
